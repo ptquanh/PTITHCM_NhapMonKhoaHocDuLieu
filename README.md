@@ -2,6 +2,7 @@
 
 > - 🎓 **Học viện Công nghệ Bưu chính Viễn thông cơ sở tại TP. Hồ Chí Minh (PTITHCM)**
 > - 📚 **Môn học:** Khoa Học Dữ Liệu (Data Science)
+> - 🏷️ **Lớp:** E23CQCNTT01-N
 > - 👨‍🏫 **Giảng viên hướng dẫn:** TS. Nguyễn Thị Tuyết Hải
 
 Chào mừng bạn đến với **Data-Science-Course** — kho lưu trữ tổng hợp toàn bộ bài giảng, bài tập thực hành (`Lab 1–10`, `Ensemble Learning`, `Machine Learning`), thuyết trình giữa kỳ (*Cookie Cats A/B Testing*), và đồ án cuối kỳ **GlobalAirBench** (hệ thống thu thập, chuẩn hóa và dự báo chất lượng không khí PM2.5 đa nguồn ở quy mô toàn cầu).
